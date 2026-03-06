@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="30dp"
+    android:gravity="center"
+    android:background="#F0F4F8"> <EditText
+    android:id="@+id/inputFirstNumber"
+    android:layout_width="match_parent"
+    android:layout_height="60dp"
+    android:hint="First number"
+    android:inputType="numberDecimal"
+    android:background="@android:drawable/editbox_background"
+    android:padding="15dp"
+    android:layout_marginBottom="15dp"/>
+
+    <EditText
+        android:id="@+id/inputSecondNumber"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:hint="Second number"
+        android:inputType="numberDecimal"
+        android:background="@android:drawable/editbox_background"
+        android:padding="15dp"
+        android:layout_marginBottom="25dp"/>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:weightSum="2">
+
+            <Button
+                android:id="@+id/buttonPlus"
+                android:layout_width="0dp"
+                android:layout_height="70dp"
+                android:layout_weight="1"
+                android:layout_margin="5dp"
+                android:text="+"
+                android:textSize="24sp"
+                android:backgroundTint="#2146B8"/> <Button
+            android:id="@+id/buttonMinus"
+            android:layout_width="0dp"
+            android:layout_height="70dp"
+            android:layout_weight="1"
+            android:layout_margin="5dp"
+            android:text="-"
+            android:textSize="24sp"
+            android:backgroundTint="#2146B8"/>
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:weightSum="2"
+            android:layout_marginBottom="25dp">
+
+            <Button
+                android:id="@+id/buttonMultiply"
+                android:layout_width="0dp"
+                android:layout_height="70dp"
+                android:layout_weight="1"
+                android:layout_margin="5dp"
+                android:text="*"
+                android:textSize="24sp"
+                android:backgroundTint="#2146B8"/>
+
+            <Button
+                android:id="@+id/buttonDivide"
+                android:layout_width="0dp"
+                android:layout_height="70dp"
+                android:layout_weight="1"
+                android:layout_margin="5dp"
+                android:text="/"
+                android:textSize="24sp"
+                android:backgroundTint="#2146B8"/>
+        </LinearLayout>
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/textResult"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:text="Result:"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:gravity="center_vertical"
+        android:paddingLeft="15dp"
+        android:background="@android:drawable/editbox_background"
+        android:textColor="#000000"/>
+
+</LinearLayout>
