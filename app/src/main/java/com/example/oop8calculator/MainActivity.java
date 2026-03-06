@@ -9,7 +9,6 @@ import androidx.appcompat.app.AppCompatActivity;
 
 public class MainActivity extends AppCompatActivity {
 
-    // 1. Declare UI components
     private EditText inputFirstNumber, inputSecondNumber;
     private TextView textResult;
 
