@@ -16,6 +16,3 @@ This project is a simple Android Calculator application developed for the Week 8
 1. Clone this repository to your local machine.
 2. Open the project in Android Studio.
 3. Build and run the app on an Android Emulator or a physical device.
-
-## Submission Details
-- **Code:** Correctly handles user input and mathematical operations.
